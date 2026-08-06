@@ -1,0 +1,12 @@
+fastapi==0.120.0
+uvicorn[standard]==0.23.2
+python-dotenv==1.0.0
+pydantic==2.13.1
+pydantic-settings==2.0.0
+sqlalchemy==1.4.49
+aiocouch==4.0.1
+email-validator==1.4.2
+chromadb
+beautifulsoup4
+langchain-text-splitters
+anthropic==0.0.0
