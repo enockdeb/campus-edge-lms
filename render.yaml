@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: campus-edge-lms
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: SECRET_KEY
+        generateValue: true
+      - key: FRONTEND_PATH
+        value: /app/frontend/index.html
+      - key: CORS_ORIGINS
+        value: "*"
